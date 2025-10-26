@@ -1,0 +1,7 @@
+{
+  "name": "Adaptive Shape Sorter",
+  "description": "An intelligent shape sorting game for kids that adapts to their learning pace. It uses AI to identify challenging shapes and creates custom levels with voice-guided feedback to help them learn.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
